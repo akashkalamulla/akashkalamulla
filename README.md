@@ -8,8 +8,8 @@ AI systems, and backend services in Python.
 - 🕸️ Large-scale data extraction — resilient pipelines over changing sources
 - ⚙️ Backend services — REST APIs, automation, scheduled workflows
 
-**Currently building:** a competitor-signal monitoring agent that tracks 
-website changes, hiring activity and news.
+**Currently building:** a point-of-sale and invoicing system for a small 
+tailoring business — relational data modelling and order lifecycle tracking.
 
 ---
 
