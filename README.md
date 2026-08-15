@@ -1,42 +1,37 @@
 ## Akash Kalamulla
 
-Freelance software engineer based in Sri Lanka. I build **web scrapers, AI pipelines, and automation systems** for businesses that need data they can't get manually.
+Software engineer based in Colombo, Sri Lanka. I build data pipelines, 
+AI systems, and backend services in Python.
 
-**What I do:**
-- 🕸️ Web scraping at scale — public records, listings, structured data extraction
-- 🤖 AI/GenAI pipelines — RAG systems, document processing, agent workflows
-- ⚙️ Automation — n8n, Make.com, custom Python pipelines
+**What I work on:**
+- 🔍 Retrieval-augmented generation — document processing, embeddings, LLM-backed search
+- 🕸️ Large-scale data extraction — resilient pipelines over changing sources
+- ⚙️ Backend services — REST APIs, automation, scheduled workflows
 
-**Currently building:** a BI Agent that tracks competitor signals (website changes, hiring, news) for B2B SaaS teams.
+**Currently building:** a competitor-signal monitoring agent that tracks 
+website changes, hiring activity and news.
 
 ---
 
-### 💼 Hire me
+### 📌 Projects
 
-I take on freelance projects in scraping, AI integration, and automation.
+**[Springer RAG](link)** — End-to-end retrieval-augmented generation system 
+over academic publications. Document ingestion, OCR, chunking, vector 
+retrieval, LLM answer generation with source attribution. Deployed on AWS.
 
-**→ [View my Upwork profile](YOUR_UPWORK_URL_HERE)**
+**[Hirandi POS](link)** — Order, measurement and invoicing system for a small 
+tailoring business. Relational data modelling and order lifecycle tracking. 
+*In development.*
 
 ---
 
 ### 🛠️ Stack
 
-`Python` · `Playwright` · `Scrapy` · `BeautifulSoup` · `FastAPI` · `PostgreSQL` · `OpenAI / Anthropic APIs` · `LangChain` · `n8n` · `Docker` · `Git`
-
-Also work with: Java/Spring, React, JavaScript
+`Python` · `FastAPI` · `Django` · `Flask` · `Playwright` · `Scrapy` · 
+`BeautifulSoup` · `OpenAI / Anthropic APIs` · `Docker` · `Git` · `AWS`
 
 ---
-
-### 📝 Writing
-
-I write about scraping, AI engineering, and freelance work on [Medium](https://medium.com/@akashkalamulla).
 
 ### 🔗 Connect
 
-[LinkedIn](https://linkedin.com/in/milan-akash-kalamulla) · [Twitter/X](https://twitter.com/akash2milan) · [Medium](https://medium.com/@akashkalamulla)
-
----
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=akashkalamulla&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-</p>
+[LinkedIn](https://linkedin.com/in/akashkalamulla) · 
