@@ -19,10 +19,6 @@ tailoring business — relational data modelling and order lifecycle tracking.
 over academic publications. Document ingestion, OCR, chunking, vector 
 retrieval, LLM answer generation with source attribution. Deployed on AWS.
 
-**[Hirandi POS](link)** — Order, measurement and invoicing system for a small 
-tailoring business. Relational data modelling and order lifecycle tracking. 
-*In development.*
-
 ---
 
 ### 🛠️ Stack
